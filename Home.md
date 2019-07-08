@@ -36,7 +36,7 @@ The project rely on docker for development and production deployments. The follo
 deploy the tool using docker technology and how to configure the tool with the required environmental variables or configuration files.
 
 ```bash
-$ docker run -it -p 5000:8000 -e "ANALYTICS_SERVER=http://<ip:port or domain>" --name select_features-wrapper_method feature-selection-wrapper-method:develop
+$ docker run -it -p 5000:8000 -e "ANALYTICS_SERVER=http://<ip:port or domain>" --name select_features-wrapper_method docker-activage.satrd.es/feature-selection-wrapper-method:1.0
 ```
 
 - **ANALYTICS_SERVER** → URL where methods to be wrapped can be found.  
